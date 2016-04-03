@@ -1,2 +1,2 @@
-![Arduino Light Meter Jeff Goldberg](https://image.slidesharecdn.com/arduinolightmeter-160325202309/95/arduino-lightmeter-1-638.jpg?cb=1458937572)Welcome to the ArduinoSketches wiki!
-![arduino light meter jeff goldberg](localhost/IMG_1852.JPG)
+![](https://image.slidesharecdn.com/arduinolightmeter-160325202309/95/arduino-lightmeter-4-638.jpg?cb=1458937572)![Jeff Goldberg Arduino Light Meter](https://image.slidesharecdn.com/arduinolightmeter-160325202309/95/arduino-lightmeter-1-638.jpg?cb=1458937572)
+![Jeff Goldberg Arduino Light Meter](https://image.slidesharecdn.com/arduinolightmeter-160325202309/95/arduino-lightmeter-2-638.jpg?cb=1458937572)Welcome to the ArduinoSketches wiki!
